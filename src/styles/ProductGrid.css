@@ -1,0 +1,30 @@
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-6);
+  margin: 0 auto;
+}
+
+.product-item {
+  flex: 0 0 auto;
+  animation: fadeIn var(--transition-normal) ease;
+  width: 390px;
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    gap: var(--space-4);
+  }
+  
+}
+
+@media (max-width: 480px) {
+  .product-grid {
+    gap: var(--space-2);
+  }
+  
+  .product-item {
+    width: calc(50% - var(--space-2));
+  }
+}
